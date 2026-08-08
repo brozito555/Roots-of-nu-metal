@@ -1,0 +1,82 @@
+
+header{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    justify-content:space-around;
+}
+li{
+    display:inline-block;
+    margin:10px;
+    font-weight:normal;
+    text-align:center;
+}
+
+a{
+    color:white;
+    text-decoration:none;
+}
+html,
+body{
+    background-color:black;
+    color:white;
+    font-size:large;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: auto;
+    font-style: normal;
+    scroll-behavior: smooth;
+}
+.title{
+    line-height:0.2px;
+    font-size:10px;
+}
+p{
+    font-weight:200;
+}
+main{
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
+    align-items:center;
+    height:80vh;
+}
+h2{
+    font-size:46px;
+    line-height:10px;
+}
+span{
+    color:yellow;
+}
+a:hover{
+    color:yellow;
+    transition: 0.3s;
+}
+.a2{
+    display:flex;
+    flex-direction:row;
+    background:rgb(255, 217, 0);
+    width:150px;
+    height:30px;
+    padding:10px;
+    border-radius:20px;
+    border:1px solid grey;
+    color:black;
+    font-weight:bolder;
+    text-align:center;
+    justify-content:center;
+    align-items:center;
+    
+}
+.lista{
+    color:white;
+}
+.seila{
+    text-align:center;
+    flex-direction:column;
+    margin:10px;
+}
+.a2 p{
+    font-weight:bolder;
+    
+}
